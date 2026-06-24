@@ -2,6 +2,27 @@
 
 This repository is a local standalone Codex skill by `joehosten`.
 
+## Install
+
+Install directly from this repository with Codex's GitHub skill installer:
+
+```bash
+python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
+  --repo joehosten/codex-quality-skill \
+  --path . \
+  --name quality-pass
+```
+
+Then restart Codex to pick up the new skill.
+
+For local development, you can also symlink this repository into your Codex skills directory:
+
+```bash
+ln -s /path/to/codex-quality-skill ~/.codex/skills/quality-pass
+```
+
+Then restart Codex after creating the symlink.
+
 It provides two review scopes:
 
 - `unpushed-changes`
