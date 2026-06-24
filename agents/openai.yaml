@@ -1,0 +1,4 @@
+interface:
+  display_name: "/quality-pass"
+  short_description: "Review code, fix issues, rerun until clean"
+  default_prompt: "Use $quality-pass to run a multi-pass quality review on either unpushed changes or the full codebase, fix issues you find across security, code quality, bugs, regressions, and performance, validate them, and rerun until there are two clean passes in a row."
